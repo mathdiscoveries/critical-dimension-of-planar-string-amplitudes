@@ -1,0 +1,29 @@
+module
+
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+
+public import CriticalDimensionCheungHillmanRemmenPlanar.Stencil
+
+/-!
+# Exact row inequalities on rational boxes
+-/
+
+@[expose] public noncomputable section
+
+namespace CriticalDimensionCheungHillmanRemmenPlanar
+
+namespace Stencil
+
+set_option maxHeartbeats 8000000
+
+theorem verify_20_0 :
+    check 120 20 [1000000000000000000, 19972846205428152788, 189452986644410046928, 1134760386588024599732, 4813263608490168961720, 15367637442243093823248, 38318044861808515706704, 76398449571360540777632, 123686749065793419341568, 164170133156544142963496, 179571658672242075446864, 162076244064326496732232, 120411712321263974664736, 73148545959539049650480, 35907144507501665981436, 13971322834788590301396, 4177464934842463491676, 910865280706408776552, 131139684420760515524, 9746400931025968480, 23650112673794460] false 0 97656250 0 976562500 0 31250000000 = true := by
+  decide +kernel
+
+end Stencil
+
+end CriticalDimensionCheungHillmanRemmenPlanar

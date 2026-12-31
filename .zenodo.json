@@ -1,0 +1,109 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Critical dimension of planar string amplitudes",
+  "description": "For real λ > 0 the depth-one Gegenbauer coefficient of the monic planar residue gives the upper bound F(λ) on the critical dimension. Lean proves this obstruction, the discrete minimizer and error formulas, the extra zero at λ = 2, the lower bound 3λ+5, attainment and monotonicity of the supremum, the Taylor sign identity and the semicircle obstruction at every fixed depth L ≥ 2 for sufficiently large λ at minimizing levels. Lean proves the quadratic criterion for λ > 0, including D_c(1) = 10 and D_c(3) = 26. It also proves D_c(6) = 163/3 and D_c(λ) ≥ 163/3 for λ ≥ 6. Lean establishes D_c(λ) = F(λ) for 0 < λ ≤ 6 and all sufficiently large λ. The paper gives no numerical threshold Λ and leaves equality on 6 < λ < Λ open. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "Gegenbauer polynomials",
+    "planar amplitudes",
+    "critical dimension",
+    "math.CA",
+    "hep-th",
+    "MSC 2020: 33C45",
+    "MSC 2020: 81T30"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25825032",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/critical-dimension-of-planar-string-amplitudes",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2408.03362",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2409.09561",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2608.25183",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2201.11575",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2302.12263",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2310.12207",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2403.00906",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2406.02665",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2406.10176",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2502.20372",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2511.16280",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.28617",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.27084",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2612.21148",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

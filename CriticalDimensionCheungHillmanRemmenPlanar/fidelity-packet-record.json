@@ -1,0 +1,282 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "ae2720a269b84ae66d42f661f1ccae0468495f482f33c699d9fd437533b34fe8",
+    "lake-manifest.json": "4dfb6aff76a62d8a1a17b18c68c4b7b0230daa84aefa58d906edd687fd1b6bbe",
+    "lakefile.toml": "99d392e2eea46a541018d2324e7529d13942f52d003b897ae91dfe555473af13",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "31a1a6160633e58b47802607d10359446ecf64e468b0b3ff9af2c51bb90c18f4",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.CircleFails",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.CircleFails",
+        "details": [
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.Fcrit",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.Fcrit",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.IsCoeffs",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.Minimizer",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.epsilon",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.gegen",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.gegen",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planarP",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planarP",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_circle_estimate",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_circle_estimate",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_circle_estimate",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_bounds",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_bounds",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_sharp",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_sharp",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_small",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_small",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_expansion",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_expansion",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_global_bounds",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_global_bounds",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_quadratic_range",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_taylor_sign",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_uniform_positivity_and_gap",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_uniform_positivity_and_gap",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_uniform_positivity_and_gap",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.waveH",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.waveH",
+        "details": [
+          "tsum"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_circle_estimate": "∃ (L : ℕ) (_ : 2 ≤ L), True",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_critical_dimension_large": "True",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_bounds": "∃ (lam : ℝ) (_ : 1 + √2 ≤ lam), True",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_sharp": "True",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_small": "True",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_expansion": "∃ (lam : ℝ) (D : ℝ) (n : ℕ) (_ : 0 < lam) (_ : 3 < D) (_ : 1 ≤ n), True",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_extra_zero": "True",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_global_bounds": "∃ (lam : ℝ) (_ : 0 < lam), True",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_minimizers": "∃ (lam : ℝ) (_ : 0 < lam), True",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_quadratic_range": "True",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_taylor_sign": "∃ (lam : ℝ) (D : ℝ) (n : ℕ) (l : ℕ) (L : ℕ) (c : ℕ → ℝ) (_ : 0 < lam) (_ : 3 < D) (_ : n = l + 2 * L + 1) (_ : CriticalDimensionCheungHillmanRemmenPlanar.IsCoeffs lam D n c), True",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_uniform_positivity_and_gap": "True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_circle_estimate": "859c3063c55aec35232b7ccd1c27be1f1200633784b61d6ff782abd9cb00cc2e",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_critical_dimension_large": "20f66d5c21fed8ed06cc585532dfbb322a76c2d9768b5ee29463682d40dd2901",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_bounds": "23c9f8daf16e3b3fbfb6e052623a40ba32335f3b322c97f39e62051702d7e84c",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_sharp": "d0ef5be9634ded58f78ca7470945bfd45c2f636bea5d8c1f9e93d969c5f0bc78",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_small": "7f4043123a94e9cd4b6ebc9581204f729c84e9539bc5cad75adc89467ae67528",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_expansion": "c5e7931e45b73ba4ce553df384aac53192679b9b924082567ea04955422f52e5",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_extra_zero": "5661374d1d430ad9feaa7552204a08728b3a6bd33ae18b2def91edfa382dd51e",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_global_bounds": "11d30746e3d65c25f867767efd49f67f5c83dfc473bedb126401276acd3e725f",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_minimizers": "ce1fa2c5dd788fd894d11dc3fb7a8a3260ada169e13656725b345a50cb2c8fd0",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_quadratic_range": "3f78f5ea1b97d569b7000442d294c122e7427e3d28e4e405e69fbe8b515e2f3f",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_taylor_sign": "ddc4a2bfe4388a0761f5d18a821fd1e53ce6e0fc55325829c17493c1f3455921",
+      "CriticalDimensionCheungHillmanRemmenPlanar.planar_uniform_positivity_and_gap": "017a0cfa636f02be37cdde090b04eaef9f4dbb1f461d64b9ca1b0c26745c4bcb"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "CriticalDimensionCheungHillmanRemmenPlanar"
+}

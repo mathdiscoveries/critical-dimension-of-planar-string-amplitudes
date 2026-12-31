@@ -1,0 +1,1457 @@
+'CriticalDimensionCheungHillmanRemmenPlanar.planar_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.planar_minimizers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.planar_global_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.planar_extra_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.planar_error_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.planar_error_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.planar_error_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.planar_taylor_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.planar_circle_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.planar_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.depth_at_candidate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.depth_above_candidate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.good_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.endpoint_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.lower_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.sup_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.equality_of_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.finite_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.cutoff_gt_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.above_quadratic_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.minimizing_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.minimizing_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_contiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.slope_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.wave_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.flat_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.exp_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.uniform_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.disk_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.wave_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.stationary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.first_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.saddle_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.circle_continuity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phase_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.circle_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.circle_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.wave_small_circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.wave_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.taylor_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.first_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.first_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.first_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.second_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.depth_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.seven_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.wave_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.wave_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.below_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.sign_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.gap_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.uniform_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.critical_of_ranges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.quadratic_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.weight_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.positive_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.first_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.reversed_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.exit_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.exit_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.scalar_five_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.endpoint_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.initial_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.initial_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.superstring_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.strip_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.strip_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.three_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.planar_quadratic_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.quadratic_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.numerator_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.quad_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.six_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.numerator_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.six_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.six_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.gap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.strict_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.affine_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.affine_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.point_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.middle_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.bounded_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.bounded_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.horizontal_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.gap_consequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.uniform_iff_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.normalize_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.scaled_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.pair_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.pair_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.ordinary_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.normalized_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.fixed_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.bounded_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.depth_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.strict_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jump_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.shift_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.local_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.cone_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.long_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.end_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.row_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.small_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.compact_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.compact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.parameter_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.log_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.wave_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.diagonal_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.three_term_dominance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.tilt_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.tilt_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.thin_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.small_depth_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.interior_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.proportional_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phase_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.positive_saddle_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.real_saddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.taylor_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.planar_critical_dimension_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.planar_uniform_positivity_and_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.Cert.sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.Packed.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.Packed.check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.Packed.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.Packed.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.Packed.single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.affine_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.affine_low_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.affine_low_11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.affine_low_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.affine_low_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.affine_low_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.affine_low_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.affine_low_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.affine_low_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.affine_low_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.affine_low_9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.affine_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.clear_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.digit_bit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.endpoint_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.eval_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.eval_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.eval_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.eval_paths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.eval_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.eval_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.eval_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.eval_sweep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.factors_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.high_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.low_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.mask_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.paths_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.paths_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.point_low_7_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.point_low_7_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.point_low_8_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.point_low_8_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.point_low_9_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.point_low_9_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.point_low_9_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.point_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.quad_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.quad_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.quad_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.quad_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.quad_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.radix' depends on axioms: [propext, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.signed_digits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.six_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.six_low_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.six_low_11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.six_low_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.six_low_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.six_low_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.six_low_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.six_low_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.six_low_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.six_low_9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.six_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.slot_bound' depends on axioms: [propext, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.slot_inj' depends on axioms: [propext, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.strip_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.sweep_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_3_0_3_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_3_0_3_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_3_0_6_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_3_0_6_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_3_3_4_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_3_3_4_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_3_4_6_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_3_4_6_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_4_0_3_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_4_0_3_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_4_0_6_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_4_0_6_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_4_3_4_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_4_3_4_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_4_4_6_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_4_4_6_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_5_0_6_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.test_5_0_6_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.wide_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Packing.wide_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.action_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.action_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.affine_sample' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.affine_sample_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.alpha_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.alpha_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.basis_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.basis_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.buffer_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.buffer_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.candidate_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.candidate_one_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.circle_negative_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.circle_positive_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.coeffs_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.coeffs_one_wrong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.column_entry_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.column_entry_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.column_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.column_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.constant_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.constant_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.covered_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.covered_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.dims_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.dims_eleven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.distant_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.distant_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.drift_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.drift_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.entry_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.entry_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.epsilon_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.epsilon_one_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.euler_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.euler_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.evenTerm_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.evenTerm_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.factors_sample' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.factors_sample_ne' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.gegen_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.gegen_two_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.interval_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.interval_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.jet_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.jet_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.jump_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.jump_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.level_five_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.minimizer_four_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.minimizer_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.nonneg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.nonneg_three_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.normalizedWeight_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.normalizedWeight_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.numerator_sample' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.numerator_sample_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.oddRatio_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.oddRatio_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.packed_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.packed_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.pairTerm_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.pairTerm_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.passes_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.passes_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.paths_sample' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.paths_sample_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.phase_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.phi_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.phi_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planarP_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planarP_three_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_circle_estimate_nonvacuous' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_critical_dimension_large_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_error_bounds_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_error_sharp_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_error_small_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_expansion_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_global_bounds_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_minimizers_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_quadratic_range_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_taylor_sign_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_uniform_positivity_and_gap_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.point_sample' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.point_sample_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.point_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.point_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.poly_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.poly_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.potential_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.potential_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.projection_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.projection_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.quad_sample' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.quad_sample_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.ratio_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.ratio_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.residue_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.residue_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.rise_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.rise_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.rowFactor_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.rowFactor_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.row_checks_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.row_checks_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.row_cover_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.row_cover_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.scaledEntry_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.scaledEntry_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.scaledStep_sample' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.scaledStep_sample_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.sign_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.sign_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.six_sample' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.six_sample_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.slope_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.slope_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.slot_sample' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.slot_sample_ne' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_accumulate_test' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_accumulate_test_ne' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_atIndex_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_atIndex_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_base_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_base_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_boxTest_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_boxTest_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_check_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_check_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_convolve_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_convolve_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_denom_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_denom_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_everyRow_test' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_everyRow_test_ne' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_factor_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_factor_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_low_test' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_low_test_ne' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_mass_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_mass_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_middle_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_middle_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_outer_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_outer_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_plus_test' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_plus_test_ne' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_raw_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_raw_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_sample_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_sample_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_scale_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_scale_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_screen_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_screen_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_testForm_test' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_testForm_test_ne' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_times_test' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_times_test_ne' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_triple_test' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_triple_test_ne' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_zeroForm_test' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.stencil_zeroForm_test_ne' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.strip_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.strip_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.sweep_sample' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.sweep_sample_ne' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.symbolAt_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.symbolAt_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.symbol_entry_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.symbol_entry_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.term_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.term_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.tilt_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.tilt_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.tilt_slope_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.tilt_slope_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.valid_check' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.value_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.value_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.varT_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.varT_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.varX_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.varX_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.varY_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.varY_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.varZ_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.varZ_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.waveFactor_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.waveFactor_test_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.waveH_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.waveH_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.wave_slope_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.wave_slope_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.weight_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.weight_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.zetaRow_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Sanity.zetaRow_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.along_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.along_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.along_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.alpha_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.atIndex_eq' does not depend on any axioms
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.band10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.band11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.band12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.band16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.band20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.band6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.band8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.band9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.base_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.box_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.check_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.convolve_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.everyRow_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.factor_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.from_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.interp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.inv_tilt_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.middle_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.outer_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.quad_interp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.raw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.scale_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.screen_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.splitD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.splitQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.splitT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.test_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.vacant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.value_accumulate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.value_plus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.value_times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_0' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_1' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_10' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_11' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_12' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_13' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_14' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_15' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_16' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_2' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_3' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_4' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_5' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_6' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_7' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_8' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_10_9' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_0' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_1' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_10' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_11' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_12' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_13' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_14' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_15' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_16' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_17' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_18' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_19' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_2' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_20' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_21' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_22' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_23' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_24' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_25' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_26' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_27' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_28' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_29' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_3' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_30' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_31' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_32' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_33' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_34' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_35' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_36' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_37' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_38' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_39' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_4' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_40' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_41' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_42' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_43' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_44' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_45' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_46' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_47' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_48' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_49' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_5' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_50' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_51' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_52' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_53' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_54' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_55' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_56' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_57' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_58' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_59' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_6' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_60' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_61' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_62' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_63' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_64' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_65' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_66' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_67' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_68' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_69' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_7' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_70' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_71' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_72' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_73' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_74' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_75' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_76' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_77' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_78' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_79' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_8' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_80' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_81' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_82' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_83' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_84' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_85' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_86' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_87' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_88' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_89' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_9' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_90' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_91' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_92' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_11_93' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_0' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_1' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_10' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_11' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_12' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_13' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_14' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_15' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_16' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_17' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_18' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_19' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_2' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_20' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_21' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_22' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_23' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_24' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_25' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_26' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_27' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_28' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_29' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_3' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_30' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_31' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_32' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_33' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_34' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_35' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_36' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_37' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_38' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_39' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_4' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_40' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_41' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_5' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_6' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_7' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_8' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_12_9' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_0' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_1' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_10' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_11' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_12' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_13' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_14' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_15' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_16' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_17' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_18' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_19' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_2' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_20' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_21' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_22' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_23' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_3' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_4' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_5' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_6' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_7' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_8' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_16_9' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_0' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_1' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_10' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_11' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_12' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_13' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_14' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_15' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_16' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_17' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_18' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_19' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_2' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_20' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_21' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_22' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_23' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_24' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_25' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_26' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_27' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_28' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_29' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_3' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_30' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_31' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_32' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_33' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_34' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_35' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_36' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_37' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_38' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_39' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_4' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_40' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_41' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_42' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_43' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_44' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_45' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_46' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_47' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_48' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_5' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_6' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_7' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_8' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_20_9' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_6_0' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_8_0' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_8_1' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_8_2' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_8_3' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_8_4' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_8_5' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_8_6' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_8_7' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_8_8' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_9_0' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_9_1' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.Stencil.verify_9_2' depends on axioms: [propext]
+'CriticalDimensionCheungHillmanRemmenPlanar.action_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.action_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.action_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.affine_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.affine_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.all_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.basis_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.basis_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.basis_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.basis_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.basis_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.basis_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.basis_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.basis_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.basis_subtwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.basis_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.basis_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.bound_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.bounded_minimizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.buffer_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.buffer_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.candidate_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.candidate_gt_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.candidate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.candidate_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.candidate_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.candidate_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.cells_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.checks_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.clear_rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.coeff_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.column_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.column_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.column_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.column_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.common_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.confined_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.cost_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.cost_min_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.cost_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.cover_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.cubic_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.depth_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.depth_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.depth_two_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.diff_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.diff_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.diff_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.diff_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.dimension_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.distant_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.endpoint_lub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.endpoint_necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.entire_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.entry_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.entry_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.euler_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.euler_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.euler_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.euler_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.euler_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.euler_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.euler_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.euler_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.euler_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.even_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.expansion_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.extract_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.extract_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.extract_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.extraction_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.factorial_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.far_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.fixed_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.flux_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.flux_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.fourth_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.fourth_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.gain_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.gap_cells_of_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.good_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.good_of_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.half_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.high_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.hyperbolic_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.hyperbolic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.hyperbolic_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.hyperbolic_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.increment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jet_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jet_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jet_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jet_identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jet_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jet_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jet_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jet_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jet_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jump_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jump_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jump_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jump_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.jump_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.leading_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.leading_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.left_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.level_five_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.level_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.limit_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.log_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.lower_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.lower_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.minimizer_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.minimizer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.minimizers_adjacent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.minimizing_level_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.minimum_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.multiplier_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.negative_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.nine_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.normColumn_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.norm_column_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.norm_column_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.norm_symbol_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.odd_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.odd_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.pair_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.pair_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.pair_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.path_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_diff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_factor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_ratio_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.phi_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.point_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.power_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.project_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.project_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.project_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.project_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.project_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.project_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.project_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.project_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.project_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.quad_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.quadratic_depth_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.ratio_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.reciprocal_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.residue_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.residue_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.residue_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.right_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.rise_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.rise_from_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.rise_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.rise_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.rise_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.rise_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.row_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.scalar_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.scale_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.scale_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.scale_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.scaled_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.scaled_exp_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.scaled_exp_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.second_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.second_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.second_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.second_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.sinh_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.sinh_formal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.sinh_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.sinh_series_entire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.sinh_series_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.six_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.six_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.slope_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.slope_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.sqrt_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.square_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.step_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.strict_of_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.sup_le_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.symbol_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.tested_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.tested_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.thin_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.tilt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.tilt_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.tilt_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.tilt_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.tilt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.tilted_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.tilted_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.transfer_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.transfer_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.triangular_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.uniform_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.unique_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.wave_analytic_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.wave_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.wave_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.wave_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.weight_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.weight_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.weight_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.weight_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDimensionCheungHillmanRemmenPlanar.weight_window' depends on axioms: [propext, Classical.choice, Quot.sound]

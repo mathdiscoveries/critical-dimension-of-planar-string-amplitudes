@@ -1,0 +1,428 @@
+{
+  "schema_version": 2,
+  "discipline": "physics",
+  "sources_sha256": "f4353b58a1c1f4a7c1edb1c1d5c5ca240037339f6a9c01d4d940da78d71a0991",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 907,
+    "compared_theorems": 12,
+    "supporting": 895,
+    "note": "axiom_reports counts the standalone #print axioms queries in CriticalDimensionCheungHillmanRemmenPlanar/Verify.lean, not all declarations in the package; helper definitions and auxiliary declarations without a standalone query are not counted. Six claims (C1, C4, C5, C7, C8, C12) are marked is_main here, covering the three main theorems (C1, C4, C5) of the companion paper together with three additional headline results (C7, C8, C12). After the audit, AI systems corrected the wording of this record. Each new passage was then read by an AI system in a separate session that had not written it."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "For the one-parameter planar amplitudes of Cheung, Hillman and Remmen we consider the critical dimension D_c(λ), the largest dimension up to which all partial-wave coefficients are nonnegative, and the explicit function F(λ) = 1 + 6λ + min_{M≥3}(M + 3(λ−1)²/M). We prove D_c(λ) = F(λ) for 0 < λ ≤ 6 and for all λ ≥ Λ, where Λ is a finite number that is shown to exist but is not computed. **The bounded interval 6 < λ < Λ is not settled.** The upper bound D_c(λ) ≤ F(λ) holds for every λ > 0, so what is open there is only whether all coefficients are nonnegative at D = F(λ). On that interval we prove D_c(λ) ≥ max(163/3, 3λ+5), and that the open question amounts to finitely many coefficient inequalities, with no explicit bound on their number.",
+      "lean_theorem": "CriticalDimensionCheungHillmanRemmenPlanar.planar_critical_dimension_large",
+      "lean_statement_sha256": "20f66d5c21fed8ed06cc585532dfbb322a76c2d9768b5ee29463682d40dd2901",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "planar_critical_dimension_large proves the universal upper bound Fcrit lam ∈ upperBounds (goodDims lam) for all lam > 0, IsLUB (goodDims lam) (Fcrit lam) for all 0 < lam ≤ 6, and existence of Lam such that IsLUB (goodDims lam) (Fcrit lam) for all lam ≥ Lam. Combined with planar_global_bounds (nonemptiness of goodDims lam and the endpoint criterion) and planar_uniform_positivity_and_gap (6 ≤ Λ, the lower bound max(163/3, 3*lam+5) on (6, Λ), and the finite reduction), every assertion in C1 matches Lean exactly."
+    },
+    {
+      "id": "C2",
+      "is_main": false,
+      "informal_statement": "> Put t = −μ_n(1−x)/2 with x = cos θ. As a polynomial in x, R_n is a positive constant times ∏_{k=1}^{n−1}( x + (2k−n)/(n−1+λ) ).\n>\n> For real D > 3 define c_{n,l}(D,λ) by\n>\n> R_n = Σ_{l=0}^{n−1} c_{n,l}(D,λ) C_l^{((D−3)/2)}(x),\n>\n> where C_l^{(α)} is the Gegenbauer polynomial with generating function (1−2xt+t²)^{−α}. By parity c_{n,l} = 0 when n−1−l is odd.",
+      "lean_theorem": "CriticalDimensionCheungHillmanRemmenPlanar.planar_expansion",
+      "lean_statement_sha256": "c5e7931e45b73ba4ce553df384aac53192679b9b924082567ea04955422f52e5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "planar_expansion proves for all lam > 0, D > 3, and n ≥ 1 that the substituted Pochhammer quotient equals A * planarP lam n x for a positive real A independent of x, and that planarP lam n has a Gegenbauer expansion in gegen ((D-3)/2) l x whose coefficients on l < n are unique and vanish whenever n - 1 - l is odd. Because A > 0, all sign and zero properties of c_{n,l} are identical between R_n and planarP.",
+      "nonvacuous_witness": "CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_expansion_nonvacuous"
+    },
+    {
+      "id": "C3",
+      "is_main": false,
+      "informal_statement": "> F(λ) = 1 + 6λ + min_{M ∈ ℤ, M ≥ 3} ( M + 3(λ−1)²/M ).\n>\n> An integer M ≥ 3 attaining this minimum is called a *minimizer* for λ. There are one or two of them.",
+      "lean_theorem": "CriticalDimensionCheungHillmanRemmenPlanar.planar_minimizers",
+      "lean_statement_sha256": "ce1fa2c5dd788fd894d11dc3fb7a8a3260ada169e13656725b345a50cb2c8fd0",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Fcrit indexes {M ∈ ℤ : M ≥ 3} exactly by M : ℕ with 3 ≤ M, and planar_minimizers proves for every lam > 0 that either there is a unique M attaining Minimizer lam M or there exist M < N such that Minimizer lam k ↔ k = M ∨ k = N, establishing both attainment of the infimum and the one-or-two minimizers assertion.",
+      "nonvacuous_witness": "CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_minimizers_nonvacuous"
+    },
+    {
+      "id": "C4",
+      "is_main": true,
+      "informal_statement": "> For every real λ > 0:\n>\n> - if M is a minimizer for λ, then c_{M,M−3}(D,λ) < 0 for every D > F(λ); hence D_c(λ) ≤ F(λ);\n> - D_c(λ) ≥ 3λ+5, and D_c is nondecreasing on (0,∞).\n>\n> Consequently, for each λ > 0, D_c(λ) = F(λ) if and only if c_{n,l}(F(λ),λ) ≥ 0 for all n ≥ 1 and 0 ≤ l ≤ n−1. On 6 < λ < Λ this nonnegativity at the single value D = F(λ) is the only open part.",
+      "lean_theorem": "CriticalDimensionCheungHillmanRemmenPlanar.planar_global_bounds",
+      "lean_statement_sha256": "11d30746e3d65c25f867767efd49f67f5c83dfc473bedb126401276acd3e725f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "planar_global_bounds proves for every lam > 0 that (3*lam+5) ∈ goodDims lam, sSup (goodDims lam) is an attained IsLUB satisfying 3*lam+5 ≤ sSup (goodDims lam) ≤ Fcrit lam, sSup (goodDims lam) is nondecreasing in lam, sSup (goodDims lam) = Fcrit lam ↔ ∀ n ≥ 1, AllNonneg lam (Fcrit lam) n, c (n-3) ≥ 0 at Fcrit lam with equality iff Minimizer lam n for n ≥ 3, and c (M-3) < 0 for every minimizer M and every D > Fcrit lam.",
+      "nonvacuous_witness": "CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_global_bounds_nonvacuous"
+    },
+    {
+      "id": "C5",
+      "is_main": true,
+      "informal_statement": "> There is a real number Λ ≥ 6 such that, for every λ in (0,6] ∪ [Λ,∞):\n>\n> 1. D_c(λ) = F(λ);\n> 2. c_{n,l}(D,λ) > 0 for all 3 < D < F(λ), all n ≥ 1 and all 0 ≤ l ≤ n−1 with n−1−l even;\n> 3. at D = F(λ) all coefficients are ≥ 0, and those with n−1−l even that vanish are exactly c_{M,M−3} with M a minimizer for λ, and, only for λ = 2 (where F(2) = 17), also c_{5,0};\n> 4. c_{M,M−3}(D,λ) < 0 for every minimizer M and every D > F(λ).\n\n> For every real λ₀ > 1 there exists a real number C = C(λ₀), depending only on λ₀, such that for all real λ ≥ λ₀ and all integers n ≥ 1 with max(n, λ) ≥ C:\n>\n> - c_{n,l}(F(λ),λ) > 0 for every l with 0 ≤ l ≤ n−1, n−1−l even and l ≠ n−3;\n> - if n ≥ 3, then c_{n,n−3}(F(λ),λ) ≥ 0, with equality if and only if n is a minimizer for λ.\n>\n> In Theorem 1 one may take Λ = max(6, C(2)).\n\n> Let Λ = max(6, C(2)) and 6 < λ < Λ. Then\n>\n> max( 163/3, 3λ+5 ) ≤ D_c(λ) ≤ F(λ),\n>\n> and D_c(λ) = F(λ) if and only if c_{n,l}(F(λ),λ) ≥ 0 for all n < Λ and 0 ≤ l ≤ n−5. The set of λ in (6,Λ) with D_c(λ) ≠ F(λ) is a finite (possibly empty) union of intervals, where single points count as intervals. So the remaining range reduces to finitely many coefficient inequalities, with no explicit bound given on their number.",
+      "lean_theorem": "CriticalDimensionCheungHillmanRemmenPlanar.planar_uniform_positivity_and_gap",
+      "lean_statement_sha256": "017a0cfa636f02be37cdde090b04eaef9f4dbb1f461d64b9ca1b0c26745c4bcb",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "planar_uniform_positivity_and_gap proves the uniform cutoff C(lam₀) for every lam₀ > 1, the lower bound 5 < C for 1 < lam₀ ≤ 2, and for every C satisfying uniform 2 C with Λ = max 6 C: 6 ≤ Λ; on (0,6] ∪ [Λ,∞) IsLUB (goodDims lam) (Fcrit lam), strict positivity of allowed-parity coefficients for 3 < D < Fcrit lam, and exact nonnegativity/zero classification at D = Fcrit lam (with Fcrit 2 = 17 from planar_extra_zero and item 4 from planar_global_bounds); and on (6, Λ) the lower/upper bounds max(163/3, 3*lam+5) ≤ sSup (goodDims lam) ≤ Fcrit lam, the finite reduction n < Λ and l + 5 ≤ n, and representation of the failure set as a finite union of order-connected subsets (intervals, allowing singletons and empty union)."
+    },
+    {
+      "id": "C6",
+      "is_main": false,
+      "informal_statement": "Scalar zero at λ = 2, D = 17, n = 5",
+      "lean_theorem": "CriticalDimensionCheungHillmanRemmenPlanar.planar_extra_zero",
+      "lean_statement_sha256": "5661374d1d430ad9feaa7552204a08728b3a6bd33ae18b2def91edfa382dd51e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "planar_extra_zero proves Fcrit 2 = 17, Minimizer 2 n ↔ n = 3, and existence of c with IsCoeffs 2 17 5 c and c 0 = 0 (uniqueness on l < 5 follows from planar_expansion). The consequence 5 < C for 1 < lam₀ ≤ 2 is proved in planar_uniform_positivity_and_gap."
+    },
+    {
+      "id": "C7",
+      "is_main": true,
+      "informal_statement": "(a) For every λ > 0: D_c(λ) = (λ+2)² + 1 if and only if λ ≤ 3. In particular D_c(1) = 10 (open superstring) and D_c(3) = 26 (residues of the open bosonic string).",
+      "lean_theorem": "CriticalDimensionCheungHillmanRemmenPlanar.planar_quadratic_range",
+      "lean_statement_sha256": "3f78f5ea1b97d569b7000442d294c122e7427e3d28e4e405e69fbe8b515e2f3f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "planar_quadratic_range proves for every lam > 0 that sSup (goodDims lam) = (lam + 2)^2 + 1 ↔ lam ≤ 3, together with sSup (goodDims 1) = 10 and sSup (goodDims 3) = 26, where sSup (goodDims lam) is the true least upper bound by planar_global_bounds."
+    },
+    {
+      "id": "C8",
+      "is_main": true,
+      "informal_statement": "> (b) For λ ≥ 1+√2 write F(λ) = (6+2√3)λ + 1 − 2√3 + ε(λ). Then\n>\n> 0 ≤ ε(λ) ≤ √(1+12(λ−1)²) − 2√3(λ−1) < 1/(4√3(λ−1)),\n>\n> and ε(λ) = 0 if and only if √3(λ−1) is an integer. By Theorem 1 this describes D_c(λ) for λ in [1+√2, 6] ∪ [Λ,∞).",
+      "lean_theorem": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_bounds",
+      "lean_statement_sha256": "23c9f8daf16e3b3fbfb6e052623a40ba32335f3b322c97f39e62051702d7e84c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "planar_error_bounds proves for every lam ≥ 1 + √2 that 0 ≤ epsilon lam ≤ √(1 + 12*(lam-1)^2) - 2*√3*(lam-1) < 1 / (4*√3*(lam-1)) and epsilon lam = 0 ↔ ∃ k : ℤ, √3*(lam-1) = k. Combining with planar_critical_dimension_large and planar_global_bounds identifies Fcrit lam with D_c(lam) on [1+√2, 6] ∪ [Λ, ∞).",
+      "nonvacuous_witness": "CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_error_bounds_nonvacuous"
+    },
+    {
+      "id": "C9",
+      "is_main": false,
+      "informal_statement": "*Remark (the range 1 < λ < 1+√2).* At 3(λ−1)² = 6 the minimizer of M+3(λ−1)²/M over all integers M ≥ 1 changes from 2 to 3, so for 1 < λ < 1+√2 the constraint M ≥ 3 raises the minimum. There ε(λ) = (3−√3(λ−1))²/3, and the middle bound ε(λ) ≤ √(1+12(λ−1)²) − 2√3(λ−1) fails for every such λ.",
+      "lean_theorem": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_small",
+      "lean_statement_sha256": "7f4043123a94e9cd4b6ebc9581204f729c84e9539bc5cad75adc89467ae67528",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "planar_error_small proves for all 1 < lam < 1 + √2 that the M = 2 candidate value lies strictly below Fcrit lam, epsilon lam = (3 - √3*(lam-1))^2 / 3, and √(1 + 12*(lam-1)^2) - 2*√3*(lam-1) < epsilon lam strictly; its second conjunct classifies all unrestricted positive-integer minimizers of N + X/N for 2 < X < 12 as (M = 2 ∧ X ≤ 6) ∨ (M = 3 ∧ 6 ≤ X)."
+    },
+    {
+      "id": "C10",
+      "is_main": false,
+      "informal_statement": "> For the weaker bound let t₋ < t₊ be the two roots of 4t(3−t)² = 3 in (0,√6); t₋ = 0.08847… and t₊ = 2.44629…. For λ > 1, the strict bound ε(λ) < 1/(4√3(λ−1)) fails exactly on the closed interval\n>\n> 1 + t₋/√3 ≤ λ ≤ 1 + t₊/√3,\n>\n> that is, from 1.05108… to 2.41237…. Equality holds at the two end points, and ε(λ) is larger than the bound strictly between them. So for this weaker bound 1+√2 = 2.41421… is a sufficient threshold, not the sharp one, which is 1 + t₊/√3: the strict bound holds for every λ > 1 + t₊/√3 and fails at λ = 1 + t₊/√3. The end points are defined by the cubic; the decimals are truncated approximations.",
+      "lean_theorem": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_sharp",
+      "lean_statement_sha256": "d0ef5be9634ded58f78ca7470945bfd45c2f636bea5d8c1f9e93d969c5f0bc78",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "planar_error_sharp proves existence and uniqueness of the two roots 0 < a < b < √6 of 4*t*(3-t)^2 = 3 in (0, √6), all five truncated decimal interval enclosures for a, b, 1 + a/√3, 1 + b/√3, and 1 + √2, and for every lam > 1 the exact equivalences for bound ≤ epsilon lam, bound = epsilon lam, and bound < epsilon lam on the closed interval [1 + a/√3, 1 + b/√3]."
+    },
+    {
+      "id": "C11",
+      "is_main": false,
+      "informal_statement": "For n−1−l = 2L the sign of c_{n,l}(D,λ) is the sign of h_L = [v^L]H(v), where H(z²) = (z/sinh z)^n ₀F₁(;b;(n−1+λ)²z²/4) and b = l+(D−1)/2.",
+      "lean_theorem": "CriticalDimensionCheungHillmanRemmenPlanar.planar_taylor_sign",
+      "lean_statement_sha256": "ddc4a2bfe4388a0761f5d18a821fd1e53ce6e0fc55325829c17493c1f3455921",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "planar_taylor_sign proves for all lam > 0, D > 3, n = l + 2*L + 1, and IsCoeffs lam D n c that waveH lam D n l is complex-analytic at 0 and c l equals a positive real multiple of iteratedDeriv L (waveH lam D n l) 0 / L!, matching the sign of h_L = [v^L]H(v) exactly.",
+      "nonvacuous_witness": "CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_taylor_sign_nonvacuous"
+    },
+    {
+      "id": "C12",
+      "is_main": true,
+      "informal_statement": "> For every fixed L ≥ 2 and C₀ > 0 there is λ₁ such that for all λ ≥ λ₁, with D = F(λ), n a minimizer for λ, l = n−1−2L, and every radius 0 < R ≤ C₀/√λ,\n>\n> Re ∫_{|φ|≤π/2} H(Re^{iφ})e^{−iLφ}dφ < ∫_{π/2≤|φ|≤π} |H(Re^{iφ})|dφ.\n>\n> For fixed L and large λ this includes, for suitable C₀ = C₀(L), the circle through the smallest positive saddle point of H(v)v^{−L}. Hence bounding the left half-circle by absolute values never proves h_L > 0 there, and settling finitely many depths L < L₀ separately cannot make this estimate sufficient for all L ≥ L₀ and all large λ, whatever L₀ is.",
+      "lean_theorem": "CriticalDimensionCheungHillmanRemmenPlanar.planar_circle_estimate",
+      "lean_statement_sha256": "859c3063c55aec35232b7ccd1c27be1f1200633784b61d6ff782abd9cb00cc2e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "planar_circle_estimate proves for every L ≥ 2: (1) for every C₀ > 0 there exists lam₁ > 0 such that for all lam ≥ lam₁, every minimizer n satisfies 2*L + 1 ≤ n and for every 0 < R ≤ C₀/√lam, H lam n is continuous on Metric.closedBall 0 R and CircleFails (H lam n) L R holds; (2) there exist C₀ > 0 and lam₁ > 0 such that for all lam ≥ lam₁ and every minimizer n, 2*L + 1 ≤ n and the least positive real stationary point R of H lam n v / v^L exists, satisfies R ≤ C₀/√lam, and satisfies CircleFails (H lam n) L R. Any finite cutoff L₀ is immediately ruled out by instantiating part (1) at L = max 2 L₀.",
+      "nonvacuous_witness": "CriticalDimensionCheungHillmanRemmenPlanar.Sanity.planar_circle_estimate_nonvacuous"
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "CriticalDimensionCheungHillmanRemmenPlanar.Fcrit",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work; stated in Abstract and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes lam : ℝ with no hypothesis and defines 1 + 6 * lam + sInf {y : ℝ | ∃ M : ℕ, 3 ≤ M ∧ y = M + 3 * (lam - 1)^2 / M}. Inside the set comprehension, 3 ≤ M ensures the real denominator M is at least 3, and the set is nonempty (at M = 3) and bounded below by 0 so sInf does not hit Lean's junk value 0. The definition itself uses sInf rather than asserting attainment; attainment under 0 < lam is proved in planar_minimizers (and for all real lam in minimum_exists)."
+    },
+    {
+      "decl": "CriticalDimensionCheungHillmanRemmenPlanar.goodDims",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work, following the partial-wave positivity problem of C. Cheung, A. Hillman, and G. N. Remmen, \"Uniqueness Criteria for the Virasoro-Shapiro Amplitude\", arXiv:2408.03362v2 / Phys. Rev. D 111, 086034 (2025), section \"Planar Analogue\"; stated in Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes lam : ℝ with no hypothesis and defines the set of real D with 3 < D such that AllNonneg lam D' n holds for every real D' with 3 < D' ≤ D and every natural n ≥ 1. The definition itself assumes nothing about lam and does not assert nonemptiness or upper boundedness of the set; under 0 < lam, nonemptiness and upper boundedness are proved in planar_global_bounds."
+    },
+    {
+      "decl": "CriticalDimensionCheungHillmanRemmenPlanar.AllNonneg",
+      "discipline": "physics",
+      "canonical_reference": "Partial-wave nonnegativity (tree-level unitarity condition) in N. Arkani-Hamed, L. Eberhardt, Y.-t. Huang, and S. Mizera, \"On Unitarity of Tree-Level String Amplitudes\", arXiv:2201.11575 / JHEP 02 (2022) 197, and C. Cheung, A. Hillman, and G. N. Remmen, \"Uniqueness Criteria for the Virasoro-Shapiro Amplitude\", arXiv:2408.03362v2 / Phys. Rev. D 111, 086034 (2025), section \"Planar Analogue\"; stated in Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes lam D : ℝ and n : ℕ with no hypotheses and asserts that there exists c : ℕ → ℝ satisfying IsCoeffs lam D n c with 0 ≤ c l for all l < n. The definition itself assumes no bounds on lam, D, or n and does not assert uniqueness of c; uniqueness on l < n under 0 < lam, 3 < D, and 1 ≤ n is proved in planar_expansion."
+    },
+    {
+      "decl": "CriticalDimensionCheungHillmanRemmenPlanar.IsCoeffs",
+      "discipline": "physics",
+      "canonical_reference": "Partial-wave Gegenbauer expansion of a tree-level residue in N. Arkani-Hamed, L. Eberhardt, Y.-t. Huang, and S. Mizera, \"On Unitarity of Tree-Level String Amplitudes\", arXiv:2201.11575 / JHEP 02 (2022) 197, and C. Cheung, A. Hillman, and G. N. Remmen, \"Uniqueness Criteria for the Virasoro-Shapiro Amplitude\", arXiv:2408.03362v2 / Phys. Rev. D 111, 086034 (2025), section \"Planar Analogue\"; stated in Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes lam D : ℝ, n : ℕ, and c : ℕ → ℝ with no hypotheses and asserts that for all x : ℝ, planarP lam n x = ∑ l ∈ Finset.range n, c l * gegen ((D - 3) / 2) l x. Entries c l for l ≥ n are unconstrained, and for n = 0 the right-hand sum is 0 while planarP lam 0 x = 1 so the proposition is false. The definition assumes nothing about lam, D, or n; planar_expansion, planar_global_bounds, planar_uniform_positivity_and_gap, and planar_taylor_sign assume 0 < lam, 3 < D, and 1 ≤ n."
+    },
+    {
+      "decl": "CriticalDimensionCheungHillmanRemmenPlanar.gegen",
+      "discipline": "physics",
+      "canonical_reference": "Gegenbauer (ultraspherical) polynomials C_l^(alpha)(x) in NIST Digital Library of Mathematical Functions (DLMF), §18.5 (eq. 18.5.10) and §18.12 (eq. 18.12.4); stated in Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes α : ℝ, l : ℕ, and x : ℝ with no hypotheses and computes ∑ j ∈ Finset.range (l / 2 + 1), (-1)^j * (∏ i ∈ Finset.range (l - j), (α + i)) * (2 * x)^(l - 2 * j) / (j! * (l - 2 * j)!). Here l / 2 is natural floor division, so j ≤ l / 2 guarantees 2 * j ≤ l and j ≤ l (neither natural subtraction truncates) and the factorial denominators are positive. The definition assumes nothing about α; planar_expansion and planar_taylor_sign restrict the parameter to positive α."
+    },
+    {
+      "decl": "CriticalDimensionCheungHillmanRemmenPlanar.planarP",
+      "discipline": "physics",
+      "canonical_reference": "Monic normalization of the level-n planar residue of C. Cheung, A. Hillman, and G. N. Remmen, \"Uniqueness Criteria for the Virasoro-Shapiro Amplitude\", arXiv:2408.03362v2 / Phys. Rev. D 111, 086034 (2025), section \"Planar Analogue\"; stated in Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes lam : ℝ, n : ℕ, and x : ℝ with no hypotheses and computes ∏ k ∈ Finset.range (n - 1), (x + (2 * (k + 1) - n) / (n - 1 + lam)). The index bound n - 1 uses truncated natural subtraction (giving the empty product 1 for n = 0 and n = 1), whereas subtractions inside the factors are in ℝ. The definition assumes nothing about lam or n, so the real denominator (n : ℝ) - 1 + lam can vanish (evaluating to 0 under Lean's real division); planar_expansion, planar_global_bounds, planar_uniform_positivity_and_gap, and planar_taylor_sign assume 0 < lam and 1 ≤ n."
+    },
+    {
+      "decl": "CriticalDimensionCheungHillmanRemmenPlanar.Minimizer",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work; stated in Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes lam : ℝ and M : ℕ with no hypotheses and asserts 3 ≤ M ∧ Fcrit lam = 1 + 6 * lam + ((M : ℝ) + 3 * (lam - 1)^2 / M). If M = 0 the real division in the second conjunct evaluates to 0 while the first conjunct 3 ≤ M is false. The predicate allows ties; existence of one or two minimizers under 0 < lam is proved in planar_minimizers."
+    },
+    {
+      "decl": "CriticalDimensionCheungHillmanRemmenPlanar.epsilon",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work; stated in Corollary 4(b).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes lam : ℝ with no hypothesis and defines Fcrit lam - ((6 + 2 * Real.sqrt 3) * lam + 1 - 2 * Real.sqrt 3), applying Real.sqrt to the nonnegative constant 3. The definition itself assumes nothing about lam or the sign of the difference; bounds and sign equivalences are proved in planar_error_bounds (for 1 + √2 ≤ lam), planar_error_small (for 1 < lam < 1 + √2), and planar_error_sharp (for 1 < lam)."
+    },
+    {
+      "decl": "CriticalDimensionCheungHillmanRemmenPlanar.waveH",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work (extending the generating-function representation at λ = 3 of Q. Chen and Y. Yin, \"Exact All-Level Positivity of the Bosonic Veneziano Amplitude\", arXiv:2608.25183v1, to the general planar λ-family); stated in Proposition 5 and Step 1 (Lemma 1).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes lam D : ℝ, n l : ℕ, and v : ℂ with no hypotheses, sets b = l + (D - 1) / 2 and κ = (n : ℝ) - 1 + lam (using real subtractions), and divides the complex tsum ∑' j, (κ^2 * v / 4)^j / ((∏ i < j, (b + i)) * j!) by (∑' j, v^j / (2 * j + 1)!)^n. The definition assumes nothing about its parameters: if b = -m for some m : ℕ then the rising-factorial denominator vanishes for every j > m and Lean's complex division evaluates those terms to 0; if n ≥ 1 and the denominator series vanishes at v then the denominator power is 0 and Lean's complex division returns 0, whereas if n = 0 then the denominator power is 1 even when the series vanishes; and Lean's tsum returns 0 if a series is not summable. Analyticity at 0 under 0 < lam, 3 < D, n = l + 2 * L + 1, and IsCoeffs lam D n c is proved in planar_taylor_sign, and continuity on closed disks Metric.closedBall 0 R (for 0 < C₀ and 0 < R ≤ C₀ / √lam at D = Fcrit lam, minimizing n, l = n - 1 - 2 * L, 2 ≤ L, and sufficiently large lam) is proved in planar_circle_estimate."
+    },
+    {
+      "decl": "CriticalDimensionCheungHillmanRemmenPlanar.CircleFails",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work; stated in Proposition 5.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes H : ℂ → ℂ, L : ℕ, and R : ℝ with no hypotheses, puts f φ = H (R * exp (φ * I)), and asserts (∫ φ in -(π / 2)..(π / 2), f φ * exp (-L * φ * I)).re < (∫ φ in -π..-(π / 2), ‖f φ‖) + ∫ φ in (π / 2)..π, ‖f φ‖. The definition itself assumes no continuity or integrability of f and no bounds on L or R; if an integrand is not interval-integrable, Lean's intervalIntegral evaluates to 0. Continuity on the closed disk of radius R and bounds on L and R are supplied in planar_circle_estimate."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.CircleFails",
+      "kind": "division_operator",
+      "justification": "Real division is only Real.pi / 2 with constant nonzero denominator 2."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.CircleFails",
+      "kind": "junk_value_api",
+      "justification": "intervalIntegral is applied in planar_circle_estimate to f φ = H (R * exp (φ * I)) where ContinuousOn (H lam n) (Metric.closedBall 0 R) is proved for all 0 < R ≤ C₀ / √lam (both in part 1 and via the same lemma in part 2), ensuring integrability on [-π, π] with no junk-value fallback."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.Fcrit",
+      "kind": "division_operator",
+      "justification": "The real division 3 * (lam - 1)^2 / M is inside the comprehension guarded by 3 ≤ M, so (M : ℝ) ≥ 3 > 0."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.Fcrit",
+      "kind": "junk_value_api",
+      "justification": "sInf is taken over a set that is nonempty (M = 3) and bounded below by 0 (in fact attained by minimum_exists for every real lam), so sInf never falls back to the junk value 0."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.Fcrit",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only match on (lam - 1), which is real subtraction on ℝ, not truncating natural subtraction."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.IsCoeffs",
+      "kind": "division_operator",
+      "justification": "Real division is only (D - 3) / 2 with constant nonzero denominator 2."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.IsCoeffs",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only match on (D - 3), which is real subtraction on ℝ, not truncating natural subtraction."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.Minimizer",
+      "kind": "division_operator",
+      "justification": "The real division 3 * (lam - 1)^2 / M is paired with the conjunct 3 ≤ M, so whenever Minimizer lam M holds, (M : ℝ) ≥ 3 > 0."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.Minimizer",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only match on (lam - 1), which is real subtraction on ℝ, not truncating natural subtraction."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.epsilon",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt is applied only to the nonnegative constant 3."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.gegen",
+      "kind": "division_operator",
+      "justification": "Natural division l / 2 computes the intended floor ⌊l / 2⌋; the real denominator j! * (l - 2 * j)! is a product of positive factorials ≥ 1."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.gegen",
+      "kind": "nat_truncating_sub",
+      "justification": "For j ∈ Finset.range (l / 2 + 1), 2 * j ≤ l and j ≤ l, so both l - j and l - 2 * j are exact without truncation."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planarP",
+      "kind": "division_operator",
+      "justification": "All theorems invoking planarP assume 0 < lam and 1 ≤ n, so the real denominator (n : ℝ) - 1 + lam ≥ lam > 0."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planarP",
+      "kind": "nat_truncating_sub",
+      "justification": "All theorems invoking planarP assume 1 ≤ n, so Finset.range (n - 1) never truncates; subtractions inside the factors are in ℝ."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_circle_estimate",
+      "kind": "division_operator",
+      "justification": "The hypotheses 0 < lam₁ ≤ lam give √lam > 0 for C₀ / √lam, and 0 < r gives (r : ℂ)^L ≠ 0 for H lam n v / v^L at v = (r : ℂ)."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_circle_estimate",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt lam is evaluated under 0 < lam₁ ≤ lam, so lam > 0."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_circle_estimate",
+      "kind": "nat_truncating_sub",
+      "justification": "Both conjuncts prove 2 * L + 1 ≤ n for every minimizer n with lam₁ ≤ lam, so n - 1 - 2 * L never truncates."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_bounds",
+      "kind": "division_operator",
+      "justification": "The hypothesis 1 + √2 ≤ lam implies lam - 1 ≥ √2 > 0, so 4 * √3 * (lam - 1) > 0."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_bounds",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt is applied only to 2, 3, and 1 + 12 * (lam - 1)^2, all strictly positive."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_sharp",
+      "kind": "division_operator",
+      "justification": "√3 > 0 and the hypothesis 1 < lam implies lam - 1 > 0, so every divisor is strictly positive."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_sharp",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt is applied only to the positive constants 2, 3, and 6."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_small",
+      "kind": "division_operator",
+      "justification": "Divisors are constant 2 and 3, plus (M : ℝ) and (N : ℝ) under 1 ≤ M and 1 ≤ N, all strictly positive."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_small",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt is applied only to 2, 3, and 1 + 12 * (lam - 1)^2, all strictly positive."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_small",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only match on (lam - 1), which is real subtraction on ℝ, not truncating natural subtraction."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_expansion",
+      "kind": "division_operator",
+      "justification": "The hypothesis 0 < lam implies lam > 0, 2 ≠ 0, and every denominator factor (1 + 3 * lam) / 2 + j > 1 / 2 > 0."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_expansion",
+      "kind": "nat_truncating_sub",
+      "justification": "The hypotheses 1 ≤ n and l < n ensure n - 1 and n - 1 - l are exact without truncation."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_global_bounds",
+      "kind": "junk_value_api",
+      "justification": "The theorem itself proves (3 * lam + 5) ∈ goodDims lam and IsLUB (goodDims lam) (sSup (goodDims lam)), so sSup is a true supremum and never junk."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_global_bounds",
+      "kind": "nat_truncating_sub",
+      "justification": "c (n - 3) is guarded by 3 ≤ n, and c (M - 3) is guarded by Minimizer lam M which implies 3 ≤ M, so neither natural subtraction truncates."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_quadratic_range",
+      "kind": "junk_value_api",
+      "justification": "sSup (goodDims lam) is evaluated only for 0 < lam (and at 1 and 3), where goodDims lam is nonempty and bounded above by planar_global_bounds."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_taylor_sign",
+      "kind": "division_operator",
+      "justification": "Complex division is only by (Nat.factorial L : ℂ), which is a positive integer ≥ 1 and hence nonzero."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_uniform_positivity_and_gap",
+      "kind": "division_operator",
+      "justification": "Real division is only 163 / 3 with constant nonzero denominator 3."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_uniform_positivity_and_gap",
+      "kind": "junk_value_api",
+      "justification": "sSup (goodDims lam) is evaluated only under 6 < lam (hence 0 < lam), where goodDims lam is nonempty and bounded above by planar_global_bounds."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.planar_uniform_positivity_and_gap",
+      "kind": "nat_truncating_sub",
+      "justification": "n - 1 - l is guarded by l < n and n - 3 is guarded by 3 ≤ n; the remaining spin bounds are written with addition (l + 3 ≠ n, l + 3 = n, l + 5 ≤ n) to avoid truncation."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.waveH",
+      "kind": "division_operator",
+      "justification": "Constant divisors 2 and 4 are nonzero, j! and (2*j+1)! are positive; under 3 < D (assumed in planar_taylor_sign and satisfied by Fcrit lam in planar_circle_estimate), b = l + (D-1)/2 > 1 so rising-factorial denominators are positive, and the denominator series is nonvanishing at 0 and on Metric.closedBall 0 R where waveH is analyzed."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.waveH",
+      "kind": "junk_value_api",
+      "justification": "Both tsums in waveH are entire power series (proved summable for all v : ℂ via entire_factorial and sinh_series_entire), so neither tsum falls back to 0 for nonsummability."
+    },
+    {
+      "declaration": "CriticalDimensionCheungHillmanRemmenPlanar.waveH",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only match on D - 1 and (n : ℝ) - 1, which are real subtractions on ℝ, not truncating natural subtractions."
+    }
+  ],
+  "shipped_source_files": 156
+}

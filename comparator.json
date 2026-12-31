@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CriticalDimensionCheungHillmanRemmenPlanar.planar_critical_dimension_large",
+    "CriticalDimensionCheungHillmanRemmenPlanar.planar_expansion",
+    "CriticalDimensionCheungHillmanRemmenPlanar.planar_minimizers",
+    "CriticalDimensionCheungHillmanRemmenPlanar.planar_global_bounds",
+    "CriticalDimensionCheungHillmanRemmenPlanar.planar_uniform_positivity_and_gap",
+    "CriticalDimensionCheungHillmanRemmenPlanar.planar_extra_zero",
+    "CriticalDimensionCheungHillmanRemmenPlanar.planar_quadratic_range",
+    "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_bounds",
+    "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_small",
+    "CriticalDimensionCheungHillmanRemmenPlanar.planar_error_sharp",
+    "CriticalDimensionCheungHillmanRemmenPlanar.planar_taylor_sign",
+    "CriticalDimensionCheungHillmanRemmenPlanar.planar_circle_estimate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

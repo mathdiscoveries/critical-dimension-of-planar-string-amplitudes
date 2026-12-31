@@ -1,0 +1,250 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Critical dimension of planar string amplitudes
+  description: For real λ > 0 the depth-one Gegenbauer coefficient of the monic planar residue gives the
+    upper bound F(λ) on the critical dimension. Lean proves this obstruction, the discrete minimizer and
+    error formulas, the extra zero at λ = 2, the lower bound 3λ+5, attainment and monotonicity of the
+    supremum, the Taylor sign identity and the semicircle obstruction at every fixed depth L ≥ 2 for sufficiently large λ at minimizing levels. Lean proves the quadratic criterion for λ > 0, including D_c(1) = 10 and D_c(3) = 26. It also proves D_c(6) = 163/3 and D_c(λ) ≥ 163/3 for λ ≥ 6. Lean establishes D_c(λ) = F(λ) for 0 < λ ≤ 6 and all sufficiently large λ. The paper gives no numerical threshold Λ and leaves equality on 6 < λ < Λ
+    open. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/critical-dimension-of-planar-string-amplitudes
+  authors:
+  - Tyler B. Hughes
+  license: Apache-2.0
+  responsible_maintainers:
+  - Tyler B. Hughes
+classification:
+  arxiv:
+  - math.CA
+  - hep-th
+  msc2020:
+  - 33C45
+  - 81T30
+sources:
+- title: Critical dimension of planar string amplitudes
+  authors:
+  - Tyler B. Hughes
+  id: "https://doi.org/10.5281/zenodo.25825032"
+  type: paper
+  location: "https://doi.org/10.5281/zenodo.25825032"
+  relationship: formalizes
+  author_endorsement: participated
+  note: "The companion paper includes the earlier calculation in this project through parameter six. Lean proves all twelve claim groups, including planar_critical_dimension_large. Companion page: https://mathdiscoveries.org/results/critical-dimension-of-planar-string-amplitudes."
+- title: Uniqueness Criteria for the Virasoro-Shapiro Amplitude
+  authors:
+  - Clifford Cheung
+  - Aaron Hillman
+  - Grant N. Remmen
+  id: https://arxiv.org/abs/2408.03362
+  type: paper
+  location: Planar analogue and its residues
+  relationship: background
+  author_endorsement: n/a
+  note: Defines the family used in planar_expansion. DOI 10.1103/PhysRevD.111.086034.
+- title: On Unitarity of the Hypergeometric Amplitude
+  authors:
+  - Gareth Mansfield
+  - Marcus Spradlin
+  id: https://arxiv.org/abs/2409.09561
+  type: paper
+  location: Type I specialization and the spin n minus three coefficient
+  relationship: adapts
+  author_endorsement: n/a
+  note: The depth-one upper bound follows by substitution. Lean proves planar_upper_bound by comparing
+    polynomial coefficients directly. DOI 10.1007/JHEP02(2025)145.
+- title: Exact All-Level Positivity of the Bosonic Veneziano Amplitude
+  authors:
+  - Qi Chen
+  - Yuan Yin
+  id: https://arxiv.org/abs/2608.25183
+  type: paper
+  location: Recurrence method at λ = 3
+  relationship: adapts
+  author_endorsement: n/a
+  note: The section on finitely many end rows adapts the recurrence method to the small-parameter range of planar_uniform_positivity_and_gap.
+    The M = 3 certificate contributes to planar_quadratic_range. For 3 < λ < 6, middle_strict uses alternative recurrence certificates and dimension transfer.
+- title: "On Unitarity of Tree-Level String Amplitudes"
+  authors:
+    - "Nima Arkani-Hamed"
+    - "Lorenz Eberhardt"
+    - "Yu-tin Huang"
+    - "Sebastian Mizera"
+  id: "arXiv:2201.11575"
+  type: paper
+  location: "https://arxiv.org/abs/2201.11575"
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: "The four-point positivity range through D = 6 at λ = 1 is included in the recurrence proof of planar_uniform_positivity_and_gap. DOI 10.1007/JHEP02(2022)197."
+- title: "Stringy Dynamics from an Amplitudes Bootstrap"
+  authors:
+    - "Clifford Cheung"
+    - "Grant N. Remmen"
+  id: "arXiv:2302.12263"
+  type: paper
+  location: "https://arxiv.org/abs/2302.12263"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Numerical unitarity regions for a related bootstrap family. DOI 10.1103/PhysRevD.108.026011."
+- title: "On the positivity of the hypergeometric Veneziano amplitude"
+  authors:
+    - "Konstantinos C. Rigatos"
+  id: "arXiv:2310.12207"
+  type: paper
+  location: "https://arxiv.org/abs/2310.12207"
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: "The upper bound D ≤ 26 at the common point λ = 3 follows here from planar_upper_bound and the M = 3 cost. DOI 10.1103/PhysRevD.109.086008."
+- title: "Positivity of the Hypergeometric Coon Amplitude"
+  authors:
+    - "Bo Wang"
+  id: "arXiv:2403.00906"
+  type: paper
+  location: "https://arxiv.org/abs/2403.00906"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Unitarity conditions for a related Coon deformation. DOI 10.1007/JHEP04(2024)143."
+- title: "Bootstrap Principle for the Spectrum and Scattering of Strings"
+  authors:
+    - "Clifford Cheung"
+    - "Aaron Hillman"
+    - "Grant N. Remmen"
+  id: "arXiv:2406.02665"
+  type: paper
+  location: "https://arxiv.org/abs/2406.02665"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Bootstrap construction of string amplitudes. DOI 10.1103/PhysRevLett.133.251601."
+- title: "Scattering on the Worldvolume: Amplitude Relations in Brower-Goddard String Models"
+  authors:
+    - "N. Emil J. Bjerrum-Bohr"
+    - "Christian Baadsgaard Jepsen"
+  id: "arXiv:2406.10176"
+  type: paper
+  location: "https://arxiv.org/abs/2406.10176"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Amplitude relations for worldvolume models. DOI 10.1103/PhysRevD.110.L081902."
+- title: "Positivity of the Veneziano Amplitude in Ten Dimensions"
+  authors:
+    - "Gareth Mansfield"
+  id: "arXiv:2502.20372"
+  type: paper
+  location: "https://arxiv.org/abs/2502.20372"
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: "The four-point positivity result through D = 10 is recovered at λ = 1 by the recurrence proof of planar_uniform_positivity_and_gap. See also planar_quadratic_range. DOI 10.1007/JHEP07(2025)179."
+- title: "Worldsheet for Generalized Veneziano Amplitudes"
+  authors:
+    - "Shota Komatsu"
+    - "Pronobesh Maity"
+  id: "arXiv:2511.16280"
+  type: paper
+  location: "https://arxiv.org/abs/2511.16280"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Worldsheet realizations of generalized amplitudes. DOI 10.1103/bplf-h1vx."
+- title: "Half-ladder partial waves for all $n,d$ with applications to string theory"
+  authors:
+    - "Jeffrey V. Backus"
+  id: "arXiv:2609.28617"
+  type: paper
+  location: "https://arxiv.org/abs/2609.28617"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Multiparticle partial waves with variable intercept."
+- title: "IR extremality and UV softness in string bootstrap"
+  authors:
+    - "Shi-Lin Wan"
+    - "Ji-Yang Wang"
+    - "Shuang-Yong Zhou"
+  id: "arXiv:2610.27084"
+  type: paper
+  location: "https://arxiv.org/abs/2610.27084"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Extremality in string bootstrap problems."
+- title: Regge residues and a limit curve of zeros in meromorphic scattering amplitudes
+  authors:
+  - Baptiste Guilleminot
+  - Piotr Tourkine
+  id: "arXiv:2612.21148"
+  type: paper
+  location: "https://arxiv.org/abs/2612.21148"
+  relationship: background
+  author_endorsement: not-contacted
+  note: Large-order behavior of residues and their zeros.
+lean:
+  version: leanprover/lean4:v4.35.0
+  mathlib_version: v4.35.0
+  target: CriticalDimensionCheungHillmanRemmenPlanar
+  challenge_file: Challenge.lean
+  solution_file: Solution.lean
+  comparator_config: comparator.json
+  verify_file: CriticalDimensionCheungHillmanRemmenPlanar/Verify.lean
+  sanity_file: CriticalDimensionCheungHillmanRemmenPlanar/Sanity.lean
+verification:
+  status: verified
+  compared_theorems: 12
+  exact_claims: 12
+  total_claims: 12
+  sorry_count: 0
+  native_decide_count: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  human_refereed: false
+  disclosure: Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+related_formalizations: []
+status:
+  scope: The library proves all twelve statements listed in comparator.json. The
+    placeholder counts exclude Challenge.lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: agent
+    models: []
+    framework: Lean 4 and Mathlib
+    tool_setup: Lake builds the library and Verify.lean reports the axioms of each declaration explicitly
+      listed there.
+    prompting_notes: Formalization from the supplied mathematical statements and proofs.
+  spend_usd: not tracked
+  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. The Lean 4 kernel checks the implementation library, including the integer certificates. Verify.lean reports the axioms. The model identities for earlier mathematical discovery are not fully recorded. Challenge.lean contains the statement placeholders. Specific AI model names and versions are not included in this archive."
+fidelity:
+  divergences: The residue is monic. A positive factor in planar_expansion relates it to the substituted
+    quotient. All twelve statements retain the requested ranges.
+review:
+  status: unchecked
+  reviewers: []
+alignment:
+  namespace: CriticalDimensionCheungHillmanRemmenPlanar
+  theorems:
+  - name: planar_critical_dimension_large
+    informal: Upper bound for positive λ and equality for 0 < λ ≤ 6 and all sufficiently large λ
+  - name: planar_expansion
+    informal: Monic expansion at positive λ, D > 3 and integer levels n ≥ 1
+  - name: planar_minimizers
+    informal: One or two minimizing integers M ≥ 3 at positive λ
+  - name: planar_global_bounds
+    informal: Global bounds and endpoint criterion at positive λ
+  - name: planar_uniform_positivity_and_gap
+    informal: Uniform positivity above a floor λ₀ > 1 and reduction in the bounded gap
+  - name: planar_extra_zero
+    informal: Scalar zero at λ = 2, D = 17, n = 5
+  - name: planar_quadratic_range
+    informal: Quadratic criterion for positive λ and the two string values
+  - name: planar_error_bounds
+    informal: Candidate error at λ ≥ 1 + √2
+  - name: planar_error_small
+    informal: Constraint effect for 1 < λ < 1 + √2 and the unrestricted transition
+  - name: planar_error_sharp
+    informal: Strict reciprocal estimate for λ > 1 and its failure interval
+  - name: planar_taylor_sign
+    informal: Taylor identity for positive λ, D > 3 and n = l + 2L + 1
+  - name: planar_circle_estimate
+    informal: Semicircle comparison at fixed depth L ≥ 2 and minimizing levels for sufficiently large
+      λ
