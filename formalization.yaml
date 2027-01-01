@@ -61,7 +61,7 @@ sources:
   relationship: adapts
   author_endorsement: n/a
   note: The section on finitely many end rows adapts the recurrence method to the small-parameter range of planar_uniform_positivity_and_gap.
-    The M = 3 certificate contributes to planar_quadratic_range. For 3 < λ < 6, middle_strict uses alternative recurrence certificates and dimension transfer.
+    The M = 3 certificate contributes to planar_quadratic_range. For 3 < λ < 6, middle_strict uses alternative recurrence certificates and dimension transfer. The function waveH in planar_taylor_sign and planar_circle_estimate extends the paper's generating-function representation at λ = 3, D = 26 (equations (10) and (11)) to all λ > 0 and D > 3.
 - title: "On Unitarity of Tree-Level String Amplitudes"
   authors:
     - "Nima Arkani-Hamed"
