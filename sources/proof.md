@@ -530,7 +530,11 @@ and the right side tends to ∫_{π/2≤|φ|≤π}e^{ϱ₀cos 2φ}dφ = ∫_{|φ
 
 *The saddle circle.* Let s(R) = Σ_jjc_jR^j. The smallest positive root R of s(R) = L tends to 0 and satisfies 2c_2R² ≤ L(1+o(1)), as in Case 1b, so R ≤ C₀(L)/√λ for large λ.
 
-*Meaning.* 2πR^Lh_L is the sum of Re∫_{|φ|≤π/2}He^{−iLφ}dφ and the corresponding integral over the left half-circle. Bounding the latter from below by −∫|H|dφ over the left half-circle, that is, taking the absolute value inside the integral, leaves a negative number, for every fixed L ≥ 2 and large λ. This concerns the integral of |H| only. The modulus of the left integral itself can be much smaller than the integral of |H|, and nothing is claimed about the bound that uses this modulus. The point v = −R has asymptotically the same weight as v = R. Case 1b avoids this by splitting log H into even and odd parts, which treats the two points together. ∎
+*Meaning.* 2πR^Lh_L is the sum of Re∫_{|φ|≤π/2}He^{−iLφ}dφ and the corresponding integral over the left half-circle. Bounding the latter from below by −∫|H|dφ over the left half-circle, that is, taking the absolute value inside the integral, leaves a negative number, for every fixed L ≥ 2 and large λ, on every circle with 0 < R ≤ C₀/√λ. So this bound does not prove h_L > 0 there. This concerns the integral of |H| only. The modulus of the left integral itself can be much smaller than the integral of |H|, and nothing is claimed about the bound that uses this modulus, or about other contours. For example, H(0) = 1, so for even L and fixed λ the left integral tends to ∫_{π/2≤|φ|≤π}e^{−iLφ}dφ = 0 as R → 0, while the integral of |H| over the left half-circle tends to π.
+
+The inequality also shows that settling finitely many depths separately does not rescue this estimate. Given L₀, take the single depth L = max(L₀,2), which is not one of the depths below L₀; for this L and any C₀ > 0 the estimate fails on every circle with 0 < R ≤ C₀/√λ as soon as λ ≥ λ₁(L,C₀). So it is not sufficient for all L ≥ L₀ and all large λ.
+
+The point v = −R has asymptotically the same weight as v = R. Case 1b avoids this by splitting log H into even and odd parts, which treats the two points together. ∎
 
 ---
 

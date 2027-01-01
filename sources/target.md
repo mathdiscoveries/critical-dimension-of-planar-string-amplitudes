@@ -87,6 +87,6 @@ For n−1−l = 2L the sign of c_{n,l}(D,λ) is the sign of h_L = [v^L]H(v), whe
 
 Re ∫_{|φ|≤π/2} H(Re^{iφ})e^{−iLφ}dφ < ∫_{π/2≤|φ|≤π} |H(Re^{iφ})|dφ.
 
-For fixed L and large λ this includes, for suitable C₀ = C₀(L), the circle through the smallest positive saddle point of H(v)v^{−L}. Hence bounding the left half-circle by absolute values never proves h_L > 0 there, and settling finitely many depths L < L₀ separately cannot make this estimate sufficient for all L ≥ L₀ and all large λ, whatever L₀ is.
+For fixed L and large λ this includes, for suitable C₀ = C₀(L), the circle through the smallest positive saddle point of H(v)v^{−L}. Hence, for fixed L and C₀, bounding the real part of the integral of H(Re^{iφ})e^{−iLφ} over the left half-circle π/2 ≤ |φ| ≤ π from below by −∫_{π/2≤|φ|≤π} |H(Re^{iφ})|dφ does not prove h_L > 0 on any of these circles when λ ≥ λ₁, and settling finitely many depths L < L₀ separately cannot make this estimate sufficient for all L ≥ L₀ and all large λ, whatever L₀ is.
 
 This estimate takes the absolute value inside the integral over the left half-circle. It gives no conclusion about the modulus of that integral or about other contours.
