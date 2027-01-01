@@ -548,6 +548,24 @@ The program is self-contained, reads no data, and exits 0 only if every check pa
 - Part 4 (interval arithmetic): the numerical constants in 3.3 and Case 3.
 - Part 5: comparison of the interval formulas and of the three derivatives in the mean-value bound with direct evaluation; a control in which α₀ is replaced by α₀+0.01, which must fail and does; exact values of h_L at D = F(λ) for four values of λ > 6, which are illustration only.
 - Part 6 (exact integers): checks 6B, 6C, 6D for M = 3,…,9 and the covering E1. These are proof steps. A1 to A3, E2 and E3 are cross-checks at sample points.
-- Part 7: the identities used after (3), the signs of f at rational points on both sides of each root (7a), the decimals of the end points in λ by exact signs in ℚ(√3) (7a′), the sign change of c_{M,M−3} at D = F(λ) for sample λ on both sides of 6 (7g; the proof is (1)), the zero c_{5,0}, the table and the expansion in Lemma 7 (exact); a floating-point illustration of Proposition 5 at depth 9, where the ratio of the two sides is about 53.9, 1.34, 0.984, 0.954 at λ = 10², 10⁴, 10⁶, 10⁸.
+- Part 7: the identities used after (3), the signs of f at rational points on both sides of each root (7a), the decimals of the end points in λ by exact signs in ℚ(√3) (7a′), the sign change of c_{M,M−3} at D = F(λ) for sample λ on both sides of 6 (7g; the proof is (1)), the zero c_{5,0}, the values of F in the table below this list (7c) and the expansion in Lemma 7 (exact); a floating-point illustration of Proposition 5 at depth 9, where the ratio of the two sides is about 53.9, 1.34, 0.984, 0.954 at λ = 10², 10⁴, 10⁶, 10⁸.
+
+*Sample values of F.* Check 7c recomputes the values F(λ) in the following table from the definition of F in exact rational arithmetic and compares them.
+
+| λ | minimizers M | F(λ) |
+|---|---|---|
+| 1/2 | 3 | 29/4 |
+| 1 | 3 | 10 |
+| 2 | 3 | 17 |
+| 3 | 3 and 4 | 26 |
+| 4 | 5 | 177/5 |
+| 5 | 7 | 314/7 |
+| 6 | 9 | 163/3 |
+| 13/2 | 10 | 2363/40 |
+| 12 | 19 | 2111/19 |
+| 30 | 50 | 14073/50 |
+| 103/3 | 58 | 28055/87 |
+
+The increment of M+X/M from M to M+1 is 1−X/(M(M+1)), so the smallest minimizer is the smallest integer M ≥ 3 with M(M+1) ≥ X, and M+1 is a second minimizer exactly when M(M+1) = X. In the table this happens only at λ = 3, where X = 12 = 3·4. The table only illustrates the definition of F, and no step of the proof uses it: where a step needs a value of F, it is computed in that step. For the entries with λ ≤ 6, F(λ) = D_c(λ) by Theorem 1. For the four entries with λ > 6 the table states only the value of F, which is an upper bound for D_c(λ) by Step 1.
 
 Not established: any numerical value of C(λ₀) or Λ, and the equality D_c = F at any λ in the open interval (6,Λ).
